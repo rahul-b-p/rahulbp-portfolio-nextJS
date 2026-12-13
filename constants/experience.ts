@@ -7,7 +7,7 @@ const experienceSet: IExperience[] = [
     location: "Kakkanad, Kochi",
     period: "Nov 2024 - Present",
     description:
-      "Leading end-to-end backend and full-stack development across enterprise platforms using Java 21, Spring Boot 3, Node.js, TypeScript, Express, Next.js, and PostgreSQL. Engineered an Integrated Aviation ERP and Air Medical Evacuation system (microservices, ZATCA-integrated invoicing, HRMS, audit history, automated email reporting) and an Educational Listing & Management Platform (Algolia search, queue-based RDBMS sync, Razorpay integration). Optimized slow APIs from 1–1.5s down to 300–500ms, authored reusable auth packages (@flycatch/auth-core), and handled production log analysis and RCA via Grafana.",
+      "Leading end-to-end backend and full-stack development across enterprise platforms using Java 21, Spring Boot 3, Node.js, TypeScript, Express, Next.js, and PostgreSQL. Engineered an Integrated Aviation ERP and Air Medical Evacuation system (microservices, ZATCA-integrated invoicing, HRMS, audit history, automated email reporting) and an Educational Listing & Management Platform (Algolia search, queue-based RDBMS sync, Razorpay integration). Optimized slow APIs from 1–1.5s down to 300–500ms, authored reusable authentication modules (JWT, OAuth2, 2FA), and handled production log analysis and RCA via Grafana.",
   },
   {
     company: "Luminar Technolab",

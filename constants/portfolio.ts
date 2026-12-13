@@ -21,16 +21,6 @@ const projectSet: IProject[] = [
   },
   {
     id: 2,
-    title: "Auth Core (@flycatch/auth-core)",
-    category: PortfolioCategories.NODE,
-    image: "/placeholder.svg",
-    link: "https://github.com/rahul-b-p",
-    description:
-      "Reusable npm authentication package supporting JWT, session management, OAuth2, and two-factor authentication across Express and Next.js applications.",
-    techStack: ["TypeScript", "Node.js", "Express", "Next.js", "OAuth2 / 2FA"],
-  },
-  {
-    id: 3,
     title: "Edutrak — Student Progress System",
     category: PortfolioCategories.MERN,
     image: "/images/portfolio/edutrak.webp",
@@ -40,7 +30,7 @@ const projectSet: IProject[] = [
     techStack: ["MongoDB", "Express", "React", "Node.js", "Chart.js"],
   },
   {
-    id: 4,
+    id: 3,
     title: "Attendance Management System",
     category: PortfolioCategories.NODE,
     image: "/images/portfolio/punching.webp",
@@ -50,7 +40,7 @@ const projectSet: IProject[] = [
     techStack: ["Node.js", "Express", "MongoDB", "RBAC"],
   },
   {
-    id: 5,
+    id: 4,
     title: "Healthcare Management API",
     category: PortfolioCategories.NODE,
     image: "/images/portfolio/helthcare.webp",
@@ -60,7 +50,7 @@ const projectSet: IProject[] = [
     techStack: ["Node.js", "Express", "MongoDB", "Swagger", "JWT"],
   },
   {
-    id: 6,
+    id: 5,
     title: "News Admin Dashboard",
     category: PortfolioCategories.REACT,
     image: "/images/portfolio/newsAdmin.webp",
@@ -70,7 +60,7 @@ const projectSet: IProject[] = [
     techStack: ["React", "JavaScript", "REST API"],
   },
   {
-    id: 7,
+    id: 6,
     title: "e-Kart Storefront",
     category: PortfolioCategories.REACT,
     image: "/images/portfolio/eKart.webp",
@@ -80,7 +70,7 @@ const projectSet: IProject[] = [
     techStack: ["React", "Redux Toolkit", "Tailwind CSS"],
   },
   {
-    id: 8,
+    id: 7,
     title: "Media Player",
     category: PortfolioCategories.REACT,
     image: "/images/portfolio/mediaPlayer.webp",
@@ -93,6 +83,6 @@ const projectSet: IProject[] = [
 
 export default {
   title: "PORTFOLIO",
-  subTitle: "A Showcase of My Production Systems, Packages, and Full-Stack Projects",
+  subTitle: "A Showcase of My Personal and Full-Stack Projects",
   projectSet,
 };
