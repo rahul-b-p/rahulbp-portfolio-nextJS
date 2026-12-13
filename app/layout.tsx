@@ -7,9 +7,9 @@ import { Toaster } from "@/components/ui/Sonner";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Portfolio | Rahul B P",
-  description: "A professional portfolio website built with Next.js",
-  generator: "v0.dev",
+  title: "Rahul B P | Full-Stack & Backend Software Engineer",
+  description:
+    "Portfolio of Rahul B P — Software Engineer specializing in Java 21, Spring Boot 3, Node.js, TypeScript, Next.js, and scalable backend architecture.",
 };
 
 export default function RootLayout({

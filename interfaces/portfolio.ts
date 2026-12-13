@@ -6,10 +6,10 @@ export interface IProject {
   category: PortfolioCategories;
   image: string;
   link: string;
+  description?: string;
+  techStack?: string[];
 }
 
 export interface ProjectCardProps {
   project: IProject;
 }
-
-
