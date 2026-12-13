@@ -7,20 +7,20 @@ import data, { PortfolioCategories } from "@/constants/portfolio";
 import ProjectCard from "./ProjectCard";
 
 export default function Portfolio() {
-  const [filter, setFilter] = useState("All");
+  const [filter, setFilter] = useState<string>(PortfolioCategories.ALL);
 
   const categories = Object.values(PortfolioCategories);
 
   const projects = data.projectSet;
 
   const filteredProjects =
-    filter === "All"
+    filter === PortfolioCategories.ALL
       ? projects
       : projects.filter((project) => project.category === filter);
 
   return (
-    <Section id="portfolio" title="PORTFOLIO">
-      <div className="flex justify-center mt-8 mb-12 space-x-2">
+    <Section id="portfolio" title={data.title} subTitle={data.subTitle}>
+      <div className="flex flex-wrap justify-center gap-2 mt-8 mb-12">
         {categories.map((category) => (
           <Button
             key={category}
@@ -33,9 +33,9 @@ export default function Portfolio() {
         ))}
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-        {filteredProjects.map((project, index) => (
-          <ProjectCard key={index} project={project} />
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {filteredProjects.map((project) => (
+          <ProjectCard key={project.id} project={project} />
         ))}
       </div>
     </Section>
