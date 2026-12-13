@@ -3,19 +3,19 @@ import { IAboutPara } from "@/interfaces/about";
 const description: IAboutPara[] = [
   {
     paragraph:
-      "As a MERN (MongoDB, Express, React, Node.js) stack web developer, I specialize in building robust, scalable web applications. Having completed an intensive internship focused on the MERN stack, I gained hands-on experience in both front-end and back-end development. Currently, I work as a Node.js backend developer, where I design and implement high-performance APIs and microservices. In this role, I also contribute to my team’s Next.js-based front end, ensuring seamless integration between client-side and server-side components.",
+      "I am a Software Engineer with over two years of hands-on experience designing, building, and scaling backend and full-stack web applications. At Flycatch Infotech Pvt. Ltd., I take end-to-end ownership of complex enterprise modules—spanning Java 21, Spring Boot 3, Node.js, TypeScript, and Express on the backend, alongside Next.js and React on the frontend.",
   },
   {
     paragraph:
-      "I excel in collaborative, agile environments and dedicate myself to solving real-world challenges through clean, maintainable code. My commitment to continuous learning drives me to stay current with modern web technologies and best practices. These qualities enable me to deliver innovative solutions and excel as a full-stack developer.",
+      "My work focuses on microservice architecture, event-driven workflows, REST API engineering (idempotency, pagination, versioning, rate limiting), N+1 query optimization, and relational/NoSQL databases including PostgreSQL, MySQL, and MongoDB. I also build reusable packages, custom AI agent workflows, and production observability routines with Grafana to keep engineering delivery clean, maintainable, and fast.",
   },
 ];
 
 export default {
   title: "PROFESSIONAL PROFILE",
   subTitle:
-    "Blending backend precision with front-end versatility to build modern web applications.",
-  tagLine: "MERN Full Stack Web Developer",
+    "Engineering resilient backend systems and modern full-stack web applications.",
+  tagLine: "Full-Stack & Backend Software Engineer (Java / Spring Boot / Node.js)",
   image: "/images/profile.webp",
   description,
 };

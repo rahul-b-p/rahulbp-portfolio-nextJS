@@ -1,6 +1,6 @@
 export default {
   name: "RAHUL B P",
-  description: "SOFTWARE ENGINEER",
+  description: "FULL-STACK & BACKEND SOFTWARE ENGINEER",
   socialLinks: {
     instagram:
       "https://www.instagram.com/bpsince2001?igsh=MXRqMWoyNWI2MHo4bw==",
