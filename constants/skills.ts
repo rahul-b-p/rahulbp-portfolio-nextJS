@@ -1,22 +1,22 @@
 import { ISkill } from "@/interfaces/skills";
 
 const skillSet: ISkill[] = [
-  { name: "NodeJS", percentage: 65 },
-  { name: "React", percentage: 55 },
-  { name: "ExpressJS", percentage: 75 },
-  { name: "MongoDB", percentage: 65 },
-  { name: "PostgreSQL", percentage: 65 },
-  { name: "NextJS", percentage: 50 },
-  { name: "HTML", percentage: 80 },
-  { name: "CSS", percentage: 65 },
-  { name: "Javascript", percentage: 60 },
-  { name: "Typescript", percentage: 60 },
-  { name: "Git", percentage: 65 },
-  { name: "Docker", percentage: 50 },
+  { name: "Java 21", percentage: 85 },
+  { name: "Spring Boot 3", percentage: 85 },
+  { name: "Node.js", percentage: 85 },
+  { name: "TypeScript", percentage: 80 },
+  { name: "Express.js", percentage: 85 },
+  { name: "React / Next.js", percentage: 75 },
+  { name: "PostgreSQL", percentage: 80 },
+  { name: "MySQL", percentage: 75 },
+  { name: "MongoDB", percentage: 75 },
+  { name: "REST APIs & Microservices", percentage: 85 },
+  { name: "AWS S3 / Firebase / Supabase", percentage: 70 },
+  { name: "Git / Docker / Grafana", percentage: 75 },
 ];
 
 export default {
   title: "SKILLS",
-  subTitle: "Core Technologies and Tools I Work With",
+  subTitle: "Core Technologies, Frameworks, and Engineering Practices",
   skillSet,
 };
